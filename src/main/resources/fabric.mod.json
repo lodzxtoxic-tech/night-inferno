@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"nightinferno","version":"${version}","name":"NIGHT INFERNO ULTRA V4","environment":"client",
+"entrypoints":{"client":["zx.inferno.Inferno"]},
+"depends":{"minecraft":"26.3","fabricloader":">=0.20.1","fabric-api":"*","java":">=25"}}
